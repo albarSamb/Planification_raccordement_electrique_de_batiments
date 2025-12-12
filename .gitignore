@@ -1,0 +1,24 @@
+# Documentation files
+*.md
+*.txt
+!requirements.txt
+
+# Office documents
+*.pptx
+*.docx
+
+# Data files
+*.csv
+*.xlsx
+*.dbf
+
+# Image files
+*.png
+
+# Shapefile components
+*.shp
+*.shx
+
+# Virtual environment
+venv/
+.venv/
